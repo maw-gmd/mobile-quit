@@ -1,0 +1,12 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "android": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "maw.mobile-quit",
+    "name": "Mobile Quit Button",
+    "version": "v1.0.0",
+    "developer": "Maw",
+    "description": "Adds an X to the main menu that saves and quits the game."
+}
